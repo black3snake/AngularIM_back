@@ -84,7 +84,7 @@ MongoDBConnection.getConnection((error, connection) => {
     });
 
     app.listen(config.port, () =>
-        console.log(`Server started`)
+        console.log(`Server started:` + config.port)
     );
 })
 
